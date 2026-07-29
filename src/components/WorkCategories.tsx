@@ -20,9 +20,10 @@ const categories = [
   },
   {
     title: "Web Projects",
-    status: "Building",
-    description: "Portfolio and client websites will be added here over time.",
-    cta: "Coming soon",
+    status: "1 live",
+    description:
+      "A modern portfolio website built with Next.js, TypeScript, Tailwind CSS and Framer Motion. ",
+    cta: "View Web Projects",
     href: "/work/web",
     active: true,
   },

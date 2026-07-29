@@ -8,9 +8,14 @@ import ScreenshotLightbox from "@/components/ScreenshotLightbox";
 type IosAppScreenshotsProps = {
   projectName: string;
   images: string[];
+  imageAlts?: string[];
 };
 
-export default function IosAppScreenshots({ projectName, images }: IosAppScreenshotsProps) {
+export default function IosAppScreenshots({
+  projectName,
+  images,
+  imageAlts,
+}: IosAppScreenshotsProps) {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   return (
@@ -26,7 +31,7 @@ export default function IosAppScreenshots({ projectName, images }: IosAppScreens
             <div className="aspect-[3/4]">
               <ProjectImage
                 src={image}
-                alt={`${projectName} screenshot ${index + 1}`}
+                alt={imageAlts?.[index] ?? `${projectName} screenshot ${index + 1}`}
                 label={`${projectName} • ${String(index + 1).padStart(2, "0")}`}
                 className="transition duration-300 group-hover:scale-[1.02]"
               />

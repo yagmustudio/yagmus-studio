@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import WebProjectCard from "@/components/WebProjectCard";
+import { webProjects } from "@/data/webProjects";
+
 export const metadata: Metadata = {
   title: "Web Projects",
-  description: "Upcoming web portfolio and client projects from Yagmus Studio.",
+  description:
+    "Web experiences designed and developed by Yagmus Studio, including the Ataberk Visuals portfolio website.",
 };
 
 export default function WebProjectsPage() {
@@ -18,17 +22,13 @@ export default function WebProjectsPage() {
       <section className="mt-6 rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
         <h1 className="text-3xl font-semibold text-[#f8f8ff] sm:text-4xl">Web Projects</h1>
         <p className="mt-3 max-w-3xl text-sm text-[#f8f8ff]/76 sm:text-base">
-          Portfolio and client websites will be added here over time.
+          Showcasing web experiences designed and developed with modern frontend technologies, with
+          a focus on visual identity, interaction, responsiveness, and performance.
         </p>
 
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
-          {["Portfolio Website — In progress", "Client Websites — Coming soon"].map((item) => (
-            <article
-              key={item}
-              className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#c0c0c0]/10 via-white/[0.02] to-[#0f0f14] p-6"
-            >
-              <p className="text-base font-medium text-[#f8f8ff]">{item}</p>
-            </article>
+          {webProjects.map((project) => (
+            <WebProjectCard key={project.slug} project={project} />
           ))}
         </div>
       </section>
