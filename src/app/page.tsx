@@ -3,9 +3,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
-import SocialProjectCard from "@/components/SocialProjectCard";
 import WorkCategories from "@/components/WorkCategories";
-import { socialProjects } from "@/data/socialProjects";
 
 export default function Home() {
   return (
@@ -30,20 +28,6 @@ export default function Home() {
             </div>
 
             <WorkCategories />
-
-            <div id="social-projects" className="mt-14">
-              <h3 className="text-2xl font-semibold tracking-tight text-[#f8f8ff] sm:text-3xl">
-                Social Media Works
-              </h3>
-              <p className="mt-3 text-sm text-[#f8f8ff]/68 sm:text-base">
-                Corporate social media accounts and content series.
-              </p>
-              <div className="mt-7 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
-                {socialProjects.map((project) => (
-                  <SocialProjectCard key={project.slug} project={project} />
-                ))}
-              </div>
-            </div>
           </div>
         </section>
 
