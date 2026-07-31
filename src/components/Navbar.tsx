@@ -8,7 +8,7 @@ const navItems = [
 
 export default function Navbar() {
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#111111]/95 backdrop-blur-md">
+    <header className="site-navbar sticky top-0 z-50 border-b border-[rgba(255,255,255,0.1)] bg-[rgba(48,24,42,0.78)] backdrop-blur-md">
       <nav className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-2 sm:px-6 lg:px-8">
       <Link href="/" className="flex items-center">
   <img

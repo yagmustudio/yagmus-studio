@@ -35,17 +35,13 @@ export default function WorkCategories() {
       {categories.map((category) => (
         <Link key={category.href} href={category.href} className="block h-full">
           <article
-            className={`premium-card group flex h-full flex-col rounded-[1.75rem] border p-6 ${
-              category.active
-                ? "border-[#6a4080]/40 bg-gradient-to-br from-[#4f2d5c]/12 via-white/[0.02] to-[#0f0f14]"
-                : "border-white/10 bg-white/[0.02] hover:border-[#c0c0c0]/45"
-            }`}
+            className="premium-card group flex h-full flex-col rounded-[1.75rem] p-6"
           >
             <p className="text-xs tracking-[0.14em] text-[#b8a0c4]">{category.status}</p>
             <h3 className="mt-2 text-xl font-semibold leading-tight text-[#f8f8ff] sm:text-2xl">
               {category.title}
             </h3>
-            <p className="mt-3 flex-1 text-sm leading-relaxed text-[#f8f8ff]/75 sm:text-[0.95rem]">
+            <p className="mt-3 flex-1 text-sm leading-relaxed text-[#f8f8ff]/70 sm:text-[0.95rem]">
               {category.description}
             </p>
             <p className="mt-6 text-sm font-medium text-[#f8f8ff] group-hover:text-[#b8a0c4]">

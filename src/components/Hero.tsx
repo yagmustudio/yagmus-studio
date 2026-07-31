@@ -1,7 +1,7 @@
 export default function Hero() {
   return (
-    <section className="relative isolate overflow-hidden px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-8 rounded-[2rem] border border-white/10 bg-white/[0.04] p-6 shadow-[0_16px_48px_rgba(0,0,0,0.45)] backdrop-blur-2xl sm:p-8 lg:grid-cols-[1.1fr_0.9fr] lg:p-10">
+    <section className="section-ambient section-ambient-hero relative isolate overflow-hidden px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <div className="hero-panel-wrap relative z-10 mx-auto grid w-full max-w-6xl items-center gap-8 rounded-[2rem] p-6 sm:p-8 lg:grid-cols-[1.1fr_0.9fr] lg:p-10 hero-panel">
         <div className="relative pt-10">
         <p className="mb-4 text-sm font-medium tracking-[0.35em] text-[#b8a0c4]/90">
   YAGMUS STUDIO
@@ -11,7 +11,7 @@ export default function Hero() {
             logic in code, magic in design
           </h1>
 
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#f8f8ff]/76 sm:text-lg">
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#f8f8ff]/70 sm:text-lg">
             Software Engineering student focused on iOS, Web, and social media content design.
           </p>
 
