@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import IosAppCard, { IosAppComingSoonCard } from "@/components/IosAppCard";
+import IosAppCard from "@/components/IosAppCard";
 import { iosProjects } from "@/data/iosProjects";
 
 export const metadata: Metadata = {
   title: "iOS Apps",
-  description: "iOS app projects by Yagmus Studio, including Yagmus Shop built with SwiftUI.",
+  description: "iOS app projects by Yagmus Studio, including Yagmus Shop and PatiCampus built with SwiftUI.",
 };
 
 export default function AppsPage() {
@@ -21,15 +21,13 @@ export default function AppsPage() {
       <section className="mt-6 rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
         <h1 className="text-3xl font-semibold text-[#f8f8ff] sm:text-4xl">iOS Apps</h1>
         <p className="mt-3 max-w-3xl text-sm text-[#f8f8ff]/76 sm:text-base">
-          Showcasing my iOS projects built with SwiftUI. Yagmus Shop is now live in my portfolio,
-          while I continue developing my second iOS app.
+          Showcasing my iOS projects built with SwiftUI, featuring Yagmus Shop and PatiCampus.
         </p>
 
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
           {iosProjects.map((project) => (
             <IosAppCard key={project.slug} project={project} />
           ))}
-          <IosAppComingSoonCard label="App 02 — Coming Soon" />
         </div>
       </section>
     </main>

@@ -40,6 +40,37 @@ export const iosProjects: IosProject[] = [
       "/images/shopping-app/02.png",
     ],
   },
+  {
+    slug: "paticampus",
+    name: "PatiCampus",
+    tagline:
+      "A community-driven campus animal welfare app built with SwiftUI, featuring stray animal tracking, feeding logs, interactive campus maps, emergency bulletins, and club management.",
+    description:
+      "PatiCampus is an iOS application designed for university animal welfare communities and volunteer students to track, feed, and support stray animals across campuses. Built with SwiftUI and MapKit, the platform empowers users to maintain campus stray animal profiles, log feeding routines and sightings with timestamps, browse university welfare clubs, broadcast urgent veterinary bulletins, and coordinate volunteer activities.",
+    logoImage: "/images/paticampus/icon.png",
+    githubUrl: "https://github.com/yagmustudio/PatiCampus-iOS",
+    technologies: [
+      "Swift",
+      "SwiftUI",
+      "MapKit",
+      "CoreLocation",
+      "REST API",
+    ],
+    features: [
+      "Animal profiles",
+      "Campus map",
+      "Feeding logs",
+      "Sighting reports",
+      "Emergency bulletins",
+      "Club directory",
+      "Event tracking",
+      "Global search",
+    ],
+    screenshots: [
+      "/images/paticampus/01.png",
+      "/images/paticampus/02.png",
+    ],
+  },
 ];
 
 export const iosProjectsBySlug = new Map(

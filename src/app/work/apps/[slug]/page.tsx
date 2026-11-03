@@ -51,7 +51,7 @@ export default async function IosAppPage({ params }: IosAppPageProps) {
           {project.description}
         </p>
 
-        <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
+        <div className="mt-8 grid grid-cols-1 items-start gap-8 lg:grid-cols-2">
           <div className="flex flex-col gap-8">
             <div>
               <h2 className="text-lg font-semibold text-[#f8f8ff] sm:text-xl">Technologies</h2>
@@ -100,7 +100,7 @@ export default async function IosAppPage({ params }: IosAppPageProps) {
       <section className="mt-8">
         <h2 className="text-2xl font-semibold text-[#f8f8ff]">App Screenshots</h2>
         <p className="mt-2 text-sm text-[#f8f8ff]/70">
-          Selected screens from the Yagmus Shop iOS application.
+          {`Selected screens from the ${project.name} iOS application.`}
         </p>
         <IosAppScreenshots projectName={project.name} images={project.screenshots} />
       </section>

@@ -3,9 +3,9 @@ import Link from "next/link";
 const categories = [
   {
     title: "iOS Apps",
-    status: "1 live · 1 in progress",
+    status: "2 projects",
     description:
-      "Yagmus Shop is live in the portfolio, while a second SwiftUI app is currently in development.",
+      "Native iOS applications built with SwiftUI, featuring Yagmus Shop and PatiCampus.",
     cta: "View iOS Projects",
     href: "/work/apps",
     active: true,
