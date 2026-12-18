@@ -7,7 +7,7 @@ import { webProjects } from "@/data/webProjects";
 export const metadata: Metadata = {
   title: "Web Projects",
   description:
-    "Web experiences designed and developed by Yagmus Studio, including the Ataberk Visuals portfolio website.",
+    "Web experiences designed and developed by Yagmus Studio, including the Smart Pedestrian Crossing project website and the Ataberk Visuals portfolio website.",
 };
 
 export default function WebProjectsPage() {

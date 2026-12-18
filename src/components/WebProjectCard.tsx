@@ -19,7 +19,7 @@ export default function WebProjectCard({ project }: WebProjectCardProps) {
       <div className={previewFrameClass}>
         <ProjectImage
           src={project.coverImage}
-          alt={`${project.name} portfolio website preview`}
+          alt={project.coverImageAlt}
           label={project.name}
           className="!rounded-2xl object-cover object-bottom"
         />

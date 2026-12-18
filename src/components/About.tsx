@@ -15,14 +15,15 @@ export default function About() {
             About
           </h2>
           <p className="body-copy mt-5 space-y-4 max-w-4xl text-sm leading-relaxed sm:text-base">
-          I’m Yağmur Gökaydınoğlu, a third-year Software Engineering student at Istanbul Okan University, 
+          I’m Yağmur Gökaydınoğlu, a final-year Software Engineering student at Istanbul Okan University, 
 focused on building digital experiences that combine technology and design.</p>
 
 <p className="body-copy mt-5 space-y-4">My interests include iOS development, backend systems, web interfaces, and brand-oriented visual content. 
 
   Alongside creating social media designs for corporate clients, I also completed a backend development 
   internship at VakıfBank Headquarters, where I gained experience in enterprise software environments 
-  and collaborative product development.</p>
+  and collaborative product development. In summer 2026, I completed an iOS Developer internship 
+  at Ziraat Teknoloji.</p>
 
 <p className="body-copy mt-5 space-y-4">I enjoy blending logic with visual storytelling — creating products that are both functional and aesthetically refined.</p>
 

@@ -23,8 +23,7 @@ export async function generateMetadata({ params }: WebProjectPageProps): Promise
 
   return {
     title: project.name,
-    description:
-      "A modern portfolio website designed and developed for visual artist and VJ Ataberk Yücel using Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
+    description: project.metaDescription,
   };
 }
 
@@ -55,6 +54,15 @@ export default async function WebProjectPage({ params }: WebProjectPageProps) {
           {project.description}
         </p>
 
+        {project.role ? (
+          <div className="mt-8">
+            <h2 className="text-lg font-semibold text-[#f8f8ff] sm:text-xl">Role</h2>
+            <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[#f8f8ff]/78 sm:text-base">
+              {project.role}
+            </p>
+          </div>
+        ) : null}
+
         <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
           <div className="flex flex-col gap-8">
             <div>
@@ -81,17 +89,19 @@ export default async function WebProjectPage({ params }: WebProjectPageProps) {
                 {project.liveUrl}
               </a>
             </div>
-            <div className="border-t border-white/10 pt-8">
-              <h2 className="text-lg font-semibold text-[#f8f8ff] sm:text-xl">GitHub</h2>
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClassName}
-              >
-                {project.githubUrl}
-              </a>
-            </div>
+            {project.githubUrl ? (
+              <div className="border-t border-white/10 pt-8">
+                <h2 className="text-lg font-semibold text-[#f8f8ff] sm:text-xl">GitHub</h2>
+                <a
+                  href={project.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClassName}
+                >
+                  {project.githubUrl}
+                </a>
+              </div>
+            ) : null}
           </div>
           <div>
             <h2 className="text-lg font-semibold text-[#f8f8ff] sm:text-xl">Features</h2>
